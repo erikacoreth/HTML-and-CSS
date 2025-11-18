@@ -19,3 +19,16 @@ h1 {
     border-radius: 10px;
     background-color: #fafafa;
 }
+
+
+/* heartbeat (pulse) weather button animation */
+#get-weather-button {
+    animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.05); }
+    100% { tranform: scale(1); }
+
+}
