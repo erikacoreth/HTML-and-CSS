@@ -2,3 +2,20 @@ h1 {
     color: darkgreen;
 }
 
+/* External style: Flexbox layout */
+.content-container {
+    display: flex;
+    background-color: darkseagreen;
+    gap: 20px;
+    flex-wrap: wrap; /* makes it responseive */
+
+}
+
+/* weather and coordinate boxes */
+#weather, #coordinates {
+    flex: 1 1 300px; /* responsive layout */
+    padding: 15px;
+    border: 2px solid #ccc;
+    border-radius: 10px;
+    background-color: #fafafa;
+}
